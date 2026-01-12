@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <title>Dashboard E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Dashboard de Vendas</h1>
+ <button id="theme-toggle">🌙 Dark</button>
+
+
+<div class="cards">
+  <div class="card">
+    <i class="fa-solid fa-dollar-sign icon"></i>
+    <h2>Faturamento Total</h2>
+    <p id="revenue">R$ 0,00</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-cart-shopping icon"></i>
+    <h2>Total de Pedidos</h2>
+    <p id="orders">0</p>
+  </div>
+
+  <div class="card">
+    <i class="fa-solid fa-star icon"></i>
+    <h2>Produto Mais Vendido</h2>
+    <p id="top-product">-</p>
+  </div>
+</div>
+
+
+  <h2 class="section-title">Pedidos</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Produto</th>
+        <th>Preço</th>
+        <th>Quantidade</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody id="orders-table"></tbody>
+  </table>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<section class="charts">
+  <div class="chart-card">
+    <canvas id="revenueChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <canvas id="productsChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <canvas id="categoryChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <canvas id="materialChart"></canvas>
+  </div>
+
+  <div class="chart-card">
+    <canvas id="featuresChart"></canvas>
+  </div>
+</section>
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
